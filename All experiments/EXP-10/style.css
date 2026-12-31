@@ -1,0 +1,106 @@
+/* Universal Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* Body Styling */
+body {
+    background-color: #ffffff;
+    color: #1f2937;
+}
+/* Navbar Styling */
+.navbar {
+    background-color: #33373d;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 24px;
+    gap: 16px;
+}
+/* Website Logo Styling */
+.logo {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #ffffff;
+    text-decoration: none;
+    letter-spacing: 0.3px;
+}
+/* Navigation Links Styling */
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-left: auto;
+    margin-right: 36px;
+}
+/* Navigation Link Appearance */
+.nav-links a {
+    color: #e5e7eb;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: color 0.2s ease;
+}
+/* Navigation Link Hover Effect */
+.nav-links a:hover {
+    color: #ffffff;
+}
+/* Cart and Login Section Styling */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 0.85rem;
+}
+/* Action Links Styling */
+.nav-actions a {
+    color: #ffffff;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+/* Action Links Hover Effect */
+
+.nav-actions a:hover {
+    text-decoration: underline;
+}
+/* Main Content Styling */
+.hero {
+    padding: 18px 24px;
+}
+/* Main Heading Styling */
+.hero h1 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+    color: #111827;
+}
+/* Main Paragraph Styling */
+.hero p {
+    font-size: 0.82rem;
+    color: #6b7280;
+}
+/* Responsive Breakpoint - Mobile View */
+@media (max-width: 768px) {
+    /* Navbar Layout for Smaller Screens */
+    .navbar {
+        flex-wrap: wrap;
+        padding: 12px 16px;
+    }
+    /* Navigation Links on a New Row */
+    .nav-links {
+        order: 3;
+        width: 100%;
+        margin: 10px 0 0;
+        gap: 14px;
+        flex-wrap: wrap;
+    }
+    /* Cart and Login Alignment */
+    .nav-actions {
+        margin-left: auto;
+    }
+}

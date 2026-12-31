@@ -1,0 +1,99 @@
+/* Body Styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f4f7;
+    color: #222222;
+    margin: 20px;
+}
+/* Main Heading Styling */
+h1 {
+    text-align: center;
+    color: #1f3a5f;
+    margin-bottom: 20px;
+}
+/* Horizontal Line Styling */
+hr {
+    border: 1px solid #cccccc;
+    margin: 18px 0;
+}
+/* Registration Form Styling */
+form {
+    max-width: 520px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+/* Label Styling */
+label {
+    display: inline-block;
+    margin-bottom: 6px;
+    color: #333333;
+}
+/* Input and Select Styling */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+select,
+textarea {
+    padding: 9px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    font-size: 14px;
+    max-width: 100%;
+}
+/* Text Input Width */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+select {
+    width: 95%;
+    margin-top: 5px;
+}
+/* Radio Button Spacing */
+input[type="radio"] {
+    margin-left: 10px;
+}
+/* Address Text Area Styling */
+textarea {
+    width: 95%;
+    margin-top: 5px;
+    resize: vertical;
+}
+/* Button Styling */
+
+button {
+    background-color: #245b91;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin-right: 8px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+/* Button Hover Effect */
+button:hover {
+    background-color: #173f68;
+}
+/* Footer Styling */
+.footer {
+    text-align: center;
+    color: #666666;
+    font-size: 14px;
+}
+/* Responsive Breakpoint - Mobile View */
+@media (max-width: 600px) {
+    body {
+        margin: 10px;
+    }
+    form {
+        padding: 16px;
+    }
+    textarea {
+        width: 95%;
+    }
+}
